@@ -1,0 +1,129 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(135deg, #0f172a, #1e293b, #334155);
+
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 700px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+  text-align: center;
+  color: #1e293b;
+  margin-bottom: 25px;
+}
+
+.grupo {
+  margin-bottom: 18px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #334155;
+}
+
+textarea,
+input {
+  width: 100%;
+  border: 2px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 16px;
+  outline: none;
+}
+
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+textarea:focus,
+input:focus {
+  border-color: #2563eb;
+}
+
+.botoes {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+button {
+  border: none;
+  cursor: pointer;
+  padding: 14px;
+  border-radius: 10px;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.criptografar {
+  flex: 1;
+  background: #2563eb;
+  color: white;
+}
+
+.criptografar:hover {
+  background: #1d4ed8;
+}
+
+.descriptografar {
+  flex: 1;
+  background: #16a34a;
+  color: white;
+}
+
+.descriptografar:hover {
+  background: #15803d;
+}
+
+.copiar {
+  width: 100%;
+  background: #0f172a;
+  color: white;
+}
+
+.copiar:hover {
+  background: #020617;
+}
+
+#resultado {
+  background: #f8fafc;
+}
+
+@media (max-width: 600px) {
+  .card {
+    padding: 20px;
+  }
+
+  .botoes {
+    flex-direction: column;
+  }
+
+  h1 {
+    font-size: 1.7rem;
+  }
+}
